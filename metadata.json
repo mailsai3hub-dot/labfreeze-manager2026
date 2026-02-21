@@ -1,0 +1,17 @@
+{
+  "name": "LabFreeze Web Manager2026",
+  "short_name": "LabFreeze",
+  "description": "Enterprise Web Portal for Medical Lab Management",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3063/3063176.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0056b3",
+  "requestFramePermissions": []
+}
